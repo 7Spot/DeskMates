@@ -7,7 +7,7 @@
 直接用的话，到右边的 **Releases** 下载 DMG，打开后把 DeskMates 拖进「应用程序」。
 
 - 要求：Apple 芯片的 Mac（M1 及以后），macOS 26 以上。
-- 这个 app 没有经过 Apple 公证，第一次打开会被拦下，怎么打开见 [安装说明](packaging/安装说明.md)。
+- 从 1.0.1 起，正式版安装包使用 Apple Developer ID 签名并通过 Apple 公证。首次打开时，若 macOS 显示下载确认，点「打开」。详见 [安装说明](packaging/安装说明.md)。
 
 ## 为什么仓库里没有模型
 
